@@ -1,0 +1,15 @@
+export const invoiceCompanyConfig = {
+  name: "\u0623\u0648\u062a\u0648\u064a\u0646 \u0633\u062a\u0648\u062f\u064a\u0648",
+  englishName: "OUTWIN STUDIO",
+  logo: "",
+  tax_number: "",
+  commercial_registration: "2488486267394863",
+  address: "\u062f\u0645\u064a\u0627\u0637 \u0627\u0644\u062c\u062f\u064a\u062f\u0629\u060c \u0645\u0635\u0631",
+  phone: "+20 102 975 2463",
+  whatsapp: "+20 102 975 2463",
+  email: "studio@outwinads.com",
+  website: "outwinads.com",
+  tagline: "We don't compete. We Outwin.",
+  currency: "\u062c.\u0645",
+  paymentMethods: ["\u0627\u0644\u062a\u062d\u0648\u064a\u0644 \u0627\u0644\u0628\u0646\u0643\u064a", "Instapay", "\u0641\u0648\u062f\u0627\u0641\u0648\u0646 \u0643\u0627\u0634", "\u0627\u062a\u0635\u0627\u0644\u0627\u062a \u0643\u0627\u0634", "PayPal"],
+};

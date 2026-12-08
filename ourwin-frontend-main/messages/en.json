@@ -1,0 +1,19 @@
+{
+  "auth": {
+    "success": {
+      "signin": "Signed in successfully.",
+      "signout": "Signed out successfully.",
+      "register": "Account created successfully.",
+      "confirm_email": "Check your email to confirm your account before signing in."
+    },
+    "errors": {
+      "generic_login_error": "Unable to sign in. Please try again.",
+      "generic_logout_error": "Unable to sign out. Please try again.",
+      "generic_register_error": "Unable to create your account. Please try again.",
+      "user_already_exists": "An account with this email already exists.",
+      "weak_password": "Password should be at least 6 characters.",
+      "confirm_email": "Check your email to confirm your account before signing in.",
+      "unsupported_role": "Your account role is not supported for sign-in."
+    }
+  }
+}

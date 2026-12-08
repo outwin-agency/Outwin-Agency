@@ -1,0 +1,166 @@
+.studio-bg-hashed {
+  background-image: repeating-linear-gradient(45deg,
+      rgba(255, 255, 255, 0.12),
+      rgba(255, 255, 255, 0.12) 10px,
+      transparent 10px,
+      transparent 20px);
+}
+
+.studio-no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.studio-no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.studio-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.studio-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.studio-scrollbar::-webkit-scrollbar-thumb {
+  background: #3d4949;
+  border-radius: 4px;
+}
+
+.studio-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #69d7da;
+}
+
+/* FullCalendar dark-theme overrides for the studio admin (.calendar-override) */
+.calendar-override .fc {
+  --fc-border-color: #3d4949;
+  --fc-page-bg-color: transparent;
+  --fc-neutral-bg-color: #042232;
+  --fc-list-event-hover-bg-color: #112d3d;
+  --fc-today-bg-color: rgba(105, 215, 218, 0.06);
+  --fc-now-indicator-color: #ffb4ab;
+  color: #cbe6fc;
+}
+
+.calendar-override .fc .fc-toolbar-title {
+  font-family: var(--font-sans);
+  font-size: 20px;
+  font-weight: 600;
+  color: #cbe6fc;
+}
+
+.calendar-override .fc .fc-button {
+  background: #1d3848;
+  border: 1px solid #3d4949;
+  color: #cbe6fc;
+  text-transform: none;
+  box-shadow: none;
+}
+
+.calendar-override .fc .fc-button:hover {
+  background: #223c4d;
+}
+
+.calendar-override .fc .fc-button-primary:not(:disabled).fc-button-active,
+.calendar-override .fc .fc-button-primary:not(:disabled):active {
+  background: #69d7da;
+  border-color: #69d7da;
+  color: #003738;
+}
+
+.calendar-override .fc .fc-col-header-cell {
+  background: #001e2e;
+}
+
+.calendar-override .fc .fc-col-header-cell-cushion,
+.calendar-override .fc .fc-daygrid-day-number,
+.calendar-override .fc .fc-timegrid-slot-label-cushion,
+.calendar-override .fc .fc-list-day-text,
+.calendar-override .fc .fc-list-day-side-text {
+  color: #bcc9c9;
+}
+
+/* Available (empty) slots read as a subtle green wash across every view;
+   booked/blocked events paint over it with their own opaque colors. */
+.calendar-override .fc .fc-timegrid-slot,
+.calendar-override .fc .fc-timegrid-col-frame,
+.calendar-override .fc .fc-daygrid-day-frame {
+  background: var(--color-calendar-available-bg);
+}
+
+.calendar-override .fc .fc-daygrid-day.fc-day-today,
+.calendar-override .fc .fc-timegrid-col.fc-day-today {
+  background: rgba(105, 215, 218, 0.06);
+}
+
+.calendar-override .fc .fc-scrollgrid,
+.calendar-override .fc table {
+  border-color: #3d4949;
+}
+
+.calendar-override .fc .fc-event {
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  /* Required so fc-event-main fills the event harness */
+  display: flex;
+  overflow: visible;
+}
+
+/* Make our custom eventContent fill the entire event cell */
+.calendar-override .fc .fc-event .fc-event-main {
+  display: flex;
+  width: 100%;
+  min-height: 100%;
+  overflow: hidden;
+}
+
+.calendar-override .fc .fc-event .fc-event-main>div {
+  width: 100%;
+  min-height: 100%;
+}
+
+/* Ensure timegrid events have enough height to show icons */
+.calendar-override .fc .fc-timegrid-event-harness .fc-event {
+  min-height: 28px;
+}
+
+.calendar-override .fc-daygrid-event-dot {
+  border-color: #69d7da;
+}
+
+/* 🚫 منع التفاعل وتغيير الماوس للأيام والشبكة القديمة */
+.fc-day-past {
+  cursor: not-allowed !important;
+  background-color: rgba(255, 255, 255, 0.015) !important;
+}
+
+.fc-day-past .fc-daygrid-day-frame,
+.fc-day-past .fc-timegrid-slot {
+  pointer-events: none !important;
+}
+
+/* 🛑 منع التفاعل مع الكروت/الأحداث التي في الماضي */
+.fc-event-past {
+  pointer-events: none !important;
+  cursor: not-allowed !important;
+  opacity: 0.6;
+}
+
+/* إلغاء الـ Hover على شبكة الساعات في الماضي */
+.fc-timegrid-slot-lane.fc-day-past:hover,
+.fc-daygrid-day.fc-day-past:hover {
+  background-color: transparent !important;
+}
+
+/* تنسيق خلايا Month View */
+.fc-daygrid-day-frame {
+  min-height: 95px !important;
+}
+
+.fc-daygrid-more-link {
+  color: #00D2B4 !important;
+  font-weight: 700 !important;
+  font-size: 11px !important;
+}

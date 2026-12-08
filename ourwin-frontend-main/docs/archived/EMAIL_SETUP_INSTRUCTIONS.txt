@@ -1,0 +1,36 @@
+# تعليمات إعداد البريد الإلكتروني (هام جداً)
+
+بما أنك تستخدم بريد شركة (info@outwinads.com)، يجب عليك إعداد الـ SMTP بشكل صحيح في ملف `.env.local`.
+
+1. افتح الملف `.env.local` في المجلد `apps/web`.
+2. انسخ المحتوى التالي واستبدل القيم ببيانات الاستضافة الخاصة بك:
+
+```env
+# إيميل المرسل
+EMAIL_USER=info@outwinads.com
+
+# كلمة المرور (كلمة مرور الإيميل الخاصة بك)
+EMAIL_PASS=اكتب_كلمة_المرور_هنا
+
+# خادم الإرسال (SMTP Host)
+# يجب أن تأخذ هذا من لوحة تحكم الاستضافة (cPanel أو غيرها)
+# أمثلة شائعة:
+# - smtp.hostinger.com
+# - mail.outwinads.com
+# - smtp.zoho.com
+EMAIL_HOST=mail.outwinads.com
+
+# منفذ الإرسال (Port)
+# عادة 465 (مع SSL) أو 587 (مع TLS)
+EMAIL_PORT=465
+
+# إيميل المستقبل (تصله الرسائل)
+EMAIL_TO=info@outwinads.com
+
+# إعدادات Sanity
+NEXT_PUBLIC_SANITY_PROJECT_ID=26620ltj
+NEXT_PUBLIC_SANITY_DATASET=production
+NEXT_PUBLIC_SANITY_API_VERSION=2024-01-01
+```
+
+3. **هام جداً:** بعد حفظ الملف، اضغط `Ctrl + C` في الـ Terminal لإيقاف السيرفر، ثم اكتب `npm run dev` لتشغيله مرة أخرى. الإعدادات لن تعمل بدون إعادة التشغيل.

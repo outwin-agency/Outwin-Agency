@@ -1,0 +1,26 @@
+// Global barrel for every Zod data-model schema in lib/schemas.
+// Import from "@/lib/schemas" (or "lib/schemas") instead of reaching into
+// individual files, and reuse the bilingual validators for any new schema.
+export * from "./auditlog.schema"
+export * from "./bookingstatus.schema"
+export * from "./contentproduction.schema"
+export * from "./crewgroup.schema"
+export * from "./cronjob.schema"
+export * from "./internalmessage.schema"
+export * from "./invoice/invoice.schema"
+export * from "./invoice/invoicehistory.schema"
+export * from "./invoice/invoiceitem.schema"
+export * from "./meetingnote.schema"
+export * from "./payments/payment.schema"
+export * from "./payments/paymentmethod.schema"
+export * from "./payments/paymentstatus.schema"
+export * from "./report.schema"
+export * from "./slots/blockedslot.schema"
+export * from "./slots/timeslot.schema"
+export * from "./areas/spacetype.schema"
+export * from "./user.schema"
+export * from "./whatsapplog.schema"
+
+export * from "./validators"
+export * from "./inputs/booking-form-inputs.schema"
+export * from "./service-project-request.schema"

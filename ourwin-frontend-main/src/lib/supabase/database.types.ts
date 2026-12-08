@@ -1,0 +1,227 @@
+export type Json = string | number | boolean | null | { [key: string]: Json | undefined } | Json[];
+
+export type BookingRawMediaDelivery = "external_hard_drive" | "flash_drive" | "cloud_download_link";
+export type BookingDistanceCategory = "inside_damietta" | "neighboring_gov" | "remote_gov";
+export type BookingPowerSupply = "yes" | "no" | "unsure";
+export type BookingConfirmationMethod = "whatsapp" | "phone_call";
+
+export interface BookingCentricWorkflowDatabaseAdditions {
+  public: {
+    Functions: {
+      studio_dashboard_role: {
+        Args: Record<string, never>;
+        Returns: string | null;
+      };
+    };
+    Tables: {
+      bookings: {
+        Row: {
+          customer_id: string;
+          customer_type: string;
+          booking_customer_type: "client" | "photographer" | null;
+          photographer_rental_type: "space_only" | "space_and_equipment" | null;
+          photographer_equipments: string[] | null;
+          space_type_id: string | null;
+          service_id: string | null;
+          setup_id: string | null;
+          session_price_config_id: string | null;
+          session_key: string | null;
+          session_price: number | null;
+          requirements_snapshot: Json | null;
+          requirements_version: number | null;
+          pricing_review_required: boolean | null;
+          pricing_review_reason: string | null;
+          customer_name: string | null;
+          confirmation_method: BookingConfirmationMethod | null;
+          customer_phone: string | null;
+          customer_email: string | null;
+          location_address: string | null;
+          location_maps_url: string | null;
+          distance_category: BookingDistanceCategory | null;
+          is_indoor_location: boolean | null;
+          has_power_supply: BookingPowerSupply | null;
+          location_description: string | null;
+          attendees: number | null;
+          script_status: string | null;
+          script_idea: string | null;
+          script_file_name: string | null;
+          script_file_url: string | null;
+          script_file_path: string | null;
+          equipment_option: string | null;
+          needs_photographer: string | null;
+          needs_editing: string | null;
+          editing_type: string | null;
+          raw_media_delivery: BookingRawMediaDelivery | null;
+          custom_cameras: string | null;
+          custom_extra_lighting: boolean;
+          custom_teleprompter: boolean;
+          custom_gimbal: boolean;
+          custom_notes: string | null;
+          base_price: number | null;
+          discount_amount: number | null;
+          total_amount: number | null;
+          deposit_required: number | null;
+          amount_paid: number | null;
+          balance_due: number | null;
+          cancellation_reason: string | null;
+        };
+        Insert: {
+          customer_id?: string;
+          customer_type?: string;
+          booking_customer_type?: "client" | "photographer" | null;
+          photographer_rental_type?: "space_only" | "space_and_equipment" | null;
+          photographer_equipments?: string[] | null;
+          space_type_id?: string | null;
+          service_id?: string | null;
+          setup_id?: string | null;
+          session_price_config_id?: string | null;
+          session_key?: string | null;
+          session_price?: number | null;
+          requirements_snapshot?: Json | null;
+          requirements_version?: number | null;
+          pricing_review_required?: boolean | null;
+          pricing_review_reason?: string | null;
+          customer_name?: string | null;
+          confirmation_method?: BookingConfirmationMethod | null;
+          customer_phone?: string | null;
+          customer_email?: string | null;
+          location_address?: string | null;
+          location_maps_url?: string | null;
+          distance_category?: BookingDistanceCategory | null;
+          is_indoor_location?: boolean | null;
+          has_power_supply?: BookingPowerSupply | null;
+          location_description?: string | null;
+          attendees?: number | null;
+          script_status?: string | null;
+          script_idea?: string | null;
+          script_file_name?: string | null;
+          script_file_url?: string | null;
+          script_file_path?: string | null;
+          equipment_option?: string | null;
+          needs_photographer?: string | null;
+          needs_editing?: string | null;
+          editing_type?: string | null;
+          raw_media_delivery?: BookingRawMediaDelivery | null;
+          custom_cameras?: string | null;
+          custom_extra_lighting?: boolean;
+          custom_teleprompter?: boolean;
+          custom_gimbal?: boolean;
+          custom_notes?: string | null;
+          base_price?: number | null;
+          discount_amount?: number | null;
+          total_amount?: number | null;
+          deposit_required?: number | null;
+          amount_paid?: number | null;
+          balance_due?: number | null;
+          cancellation_reason?: string | null;
+        };
+        Update: {
+          customer_id?: string;
+          customer_type?: string;
+          booking_customer_type?: "client" | "photographer" | null;
+          photographer_rental_type?: "space_only" | "space_and_equipment" | null;
+          photographer_equipments?: string[] | null;
+          space_type_id?: string | null;
+          service_id?: string | null;
+          setup_id?: string | null;
+          session_price_config_id?: string | null;
+          session_key?: string | null;
+          session_price?: number | null;
+          requirements_snapshot?: Json | null;
+          requirements_version?: number;
+          pricing_review_required?: boolean;
+          pricing_review_reason?: string | null;
+          customer_name?: string | null;
+          confirmation_method?: BookingConfirmationMethod | null;
+          customer_phone?: string | null;
+          customer_email?: string | null;
+          location_address?: string | null;
+          location_maps_url?: string | null;
+          distance_category?: BookingDistanceCategory | null;
+          is_indoor_location?: boolean | null;
+          has_power_supply?: BookingPowerSupply | null;
+          location_description?: string | null;
+          attendees?: number | null;
+          script_status?: string | null;
+          script_idea?: string | null;
+          script_file_name?: string | null;
+          script_file_url?: string | null;
+          script_file_path?: string | null;
+          equipment_option?: string | null;
+          needs_photographer?: string | null;
+          needs_editing?: string | null;
+          editing_type?: string | null;
+          raw_media_delivery?: BookingRawMediaDelivery | null;
+          custom_cameras?: string | null;
+          custom_extra_lighting?: boolean;
+          custom_teleprompter?: boolean;
+          custom_gimbal?: boolean;
+          custom_notes?: string | null;
+          base_price?: number | null;
+          discount_amount?: number | null;
+          total_amount?: number | null;
+          deposit_required?: number | null;
+          amount_paid?: number | null;
+          balance_due?: number | null;
+          cancellation_reason?: string | null;
+        };
+      };
+      services: {
+        Row: {
+          id: string;
+          service_key: string | null;
+          service_name_ar: string;
+          service_name_en: string;
+        };
+        Insert: {
+          id?: string;
+          service_key?: string | null;
+          service_name_ar: string;
+          service_name_en: string;
+        };
+        Update: {
+          service_key?: string | null;
+          service_name_ar?: string;
+          service_name_en?: string;
+        };
+      };
+      invoice_items: {
+        Row: { price_config_id: string | null };
+        Insert: { price_config_id?: string | null };
+        Update: { price_config_id?: string | null };
+      };
+      invoices: {
+        Row: {
+          booking_id: string | null;
+          customer_id: string | null;
+          invoice_number: string;
+          issue_date: string;
+          due_date: string | null;
+          sent_at: string | null;
+          pdf_url: string | null;
+          source_requirements_version: number | null;
+        };
+        Insert: {
+          booking_id?: string | null;
+          customer_id?: string | null;
+          invoice_number: string;
+          issue_date?: string;
+          due_date?: string | null;
+          sent_at?: string | null;
+          pdf_url?: string | null;
+          source_requirements_version?: number | null;
+        };
+        Update: {
+          booking_id?: string | null;
+          customer_id?: string | null;
+          invoice_number?: string;
+          issue_date?: string;
+          due_date?: string | null;
+          sent_at?: string | null;
+          pdf_url?: string | null;
+          source_requirements_version?: number | null;
+        };
+      };
+    };
+  };
+}

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 880">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #4ec1b2;
+      }
+    </style>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <!-- Person/influencer head -->
+    <circle class="cls-1" cx="440" cy="200" r="100"/>
+    <!-- Person body -->
+    <path class="cls-1" d="M440,320c-110,0-200,70-220,165c-5,23,12,45,36,45h368c24,0,41-22,36-45C640,390,550,320,440,320z"/>
+    <!-- Megaphone/reach element - right side -->
+    <path class="cls-1" d="M700,240c0,0,80-40,120-80c5-5,5-13,0-18L780,102c-5-5-13-5-18,0c-40,40-80,120-80,120L700,240z"/>
+    <line x1="700" y1="222" x2="700" y2="258" stroke="#4ec1b2" stroke-width="20"/>
+    <path class="cls-1" d="M660,180L820,120c8-3,8-14,0-17L660,40c-8-3-16,3-16,12v116C644,177,652,183,660,180z"/>
+    <rect class="cls-1" x="644" y="220" width="56" height="60" rx="8"/>
+    <!-- Stars/sparkles representing social engagement -->
+    <circle class="cls-1" cx="160" cy="180" r="25"/>
+    <circle class="cls-1" cx="100" cy="280" r="18"/>
+    <circle class="cls-1" cx="200" cy="320" r="14"/>
+    <!-- Like/heart icons -->
+    <path class="cls-1" d="M120,400c-30,0-54,24-54,54c0,42,54,80,54,80s54-38,54-80C174,424,150,400,120,400z"/>
+    <path class="cls-1" d="M760,380c-24,0-44,20-44,44c0,34,44,66,44,66s44-32,44-66C804,400,784,380,760,380z"/>
+    <!-- Connection lines -->
+    <line x1="440" y1="530" x2="120" y2="430" stroke="#4ec1b2" stroke-width="12" stroke-linecap="round" stroke-dasharray="20,15"/>
+    <line x1="440" y1="530" x2="760" y2="420" stroke="#4ec1b2" stroke-width="12" stroke-linecap="round" stroke-dasharray="20,15"/>
+    <!-- Bottom audience dots -->
+    <circle class="cls-1" cx="280" cy="700" r="45"/>
+    <circle class="cls-1" cx="440" cy="730" r="45"/>
+    <circle class="cls-1" cx="600" cy="700" r="45"/>
+    <circle class="cls-1" cx="160" cy="760" r="35"/>
+    <circle class="cls-1" cx="720" cy="760" r="35"/>
+    <!-- Connection lines to audience -->
+    <line x1="440" y1="530" x2="280" y2="655" stroke="#4ec1b2" stroke-width="10" stroke-linecap="round" stroke-dasharray="15,12"/>
+    <line x1="440" y1="530" x2="440" y2="685" stroke="#4ec1b2" stroke-width="10" stroke-linecap="round" stroke-dasharray="15,12"/>
+    <line x1="440" y1="530" x2="600" y2="655" stroke="#4ec1b2" stroke-width="10" stroke-linecap="round" stroke-dasharray="15,12"/>
+  </g>
+</svg>

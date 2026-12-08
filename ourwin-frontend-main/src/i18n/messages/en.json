@@ -1,0 +1,599 @@
+{
+    "auth": {
+        "success": {
+            "signin": "Signed in successfully.",
+            "signout": "Signed out successfully.",
+            "register": "Account created successfully.",
+            "confirm_email": "Please check your email to confirm your account before signing in."
+        },
+        "errors": {
+            "generic_login_error": "Unable to sign in. Please try again.",
+            "generic_logout_error": "Unable to sign out. Please try again.",
+            "generic_register_error": "Unable to create account. Please try again.",
+            "user_already_exists": "An account with this email already exists.",
+            "weak_password": "Password must be at least 6 characters long.",
+            "confirm_email": "Please check your email to confirm your account before signing in.",
+            "unsupported_role": "Your account role is not supported for signing in."
+        }
+    },
+    "ContactPage": {
+        "hero": {
+            "badge": "Let's Talk",
+            "title": "Contact",
+            "highlight": "Us",
+            "description": "Have a project in mind? An idea you want to bring to life? Or just want to know how we can help? Reach out, and our team will get back to you within 24 hours."
+        },
+        "actions": {
+            "sendMessage": "Send Message",
+            "callNow": "Call Now",
+            "copied": "Copied!",
+            "copy": "Copy",
+            "send": "Send",
+            "tapToCall": "Tap to Call",
+            "openMaps": "Open in Maps",
+            "directions": "Get Directions"
+        },
+        "quickInfo": {
+            "response": "24-Hour Response",
+            "region": "Egypt & the Gulf",
+            "consultation": "Free Consultation"
+        },
+        "channels": {
+            "title": "Communication",
+            "highlight": "Channels",
+            "general": {
+                "label": "General Inquiries",
+                "description": "For general questions and info about our services"
+            },
+            "business": {
+                "label": "Business Collaboration",
+                "description": "Strategic partnerships and business opportunities"
+            },
+            "jobs": {
+                "label": "Careers",
+                "description": "Join our team and grow your career with Outwin"
+            },
+            "sales": {
+                "label": "Sales Department",
+                "hours": "Sun - Thu: 9 AM - 6 PM"
+            },
+            "support": {
+                "label": "Support Line",
+                "hours": "Support available 24/7"
+            }
+        },
+        "tabs": {
+            "emails": "Email",
+            "phone": "Phone",
+            "locations": "Location"
+        },
+        "location": {
+            "city": "New Damietta, Egypt",
+            "address": "New Damietta, Damietta — Arab Republic of Egypt",
+            "hours": "Sun - Thu: 9:00 AM - 6:00 PM"
+        },
+        "form": {
+            "title": "Send Us a",
+            "highlight": "Message",
+            "description": "Fill out the form below, and we'll get back to you within 24 hours. Our team is excited to learn more about your project!",
+            "nameLabel": "Full Name",
+            "namePlaceholder": "Enter your full name",
+            "emailLabel": "Email Address",
+            "emailPlaceholder": "Enter your email address",
+            "phoneLabel": "Phone Number",
+            "phonePlaceholder": "Enter your phone number",
+            "budgetLabel": "Expected Budget (USD)",
+            "budgetPlaceholder": "Example: USD 50,000 - 100,000",
+            "serviceLabel": "Service of Interest",
+            "servicePlaceholder": "Select a service...",
+            "messageLabel": "Your Message",
+            "messagePlaceholder": "Tell us about your project, goals, or inquiries...",
+            "sending": "Sending...",
+            "submit": "Send Message",
+            "success": "Message sent successfully! We will contact you within 24 hours.",
+            "error": "Failed to send the form. Please try again.",
+            "finePrint": "We will reply within {hours}. No spam.",
+            "hours": "24 hours"
+        },
+        "info": {
+            "workingHours": {
+                "title": "Working Hours",
+                "description": "Sun - Thu: 9 AM - 6 PM (Egypt Time)"
+            },
+            "office": {
+                "title": "Our Office",
+                "description": "New Damietta, Egypt"
+            },
+            "response": {
+                "title": "Quick Response",
+                "description": "We reply within 24 hours"
+            }
+        }
+    },
+    "HomeMetadata": {
+        "title": "Outwin Agency - Digital Solutions Designed for Growth",
+        "description": "Outwin is a full-service digital agency specializing in marketing, branding, web development, and media production. We help businesses grow through data-driven strategies."
+    },
+    "Navbar": {
+        "home": "Home",
+        "about": "About Us",
+        "services": "Services",
+        "projects": "Projects",
+        "clients": "Clients",
+        "blog": "Blog",
+        "portfolio": "Portfolio",
+        "studio": "Studio",
+        "contactUs": "Contact Us",
+        "ariaNavigation": "Main Menu",
+        "ariaLogo": "Outwin Homepage",
+        "ariaOpenMenu": "Open Menu",
+        "ariaCloseMenu": "Close Menu",
+        "switchLanguage": "Switch to Arabic"
+    },
+    "Hero": {
+        "titleLine1": "Digital Solutions",
+        "titleLine2": "Built for Growth",
+        "description": "At Outwin, we craft digital experiences that don't just look good — they drive measurable results. From marketing and branding to production and development, we help businesses grow with clarity, strategy, and confidence.",
+        "viewPortfolio": "View portfolio",
+        "startProject": "Start Project"
+    },
+    "Stats": {
+        "clients": "Clients",
+        "projects": "Projects",
+        "happyClients": "Happy Clients",
+        "creativeAssets": "Creative Assets",
+        "yearsExp": "Years Exp"
+    },
+    "Services": {
+        "title": "Our Services",
+        "highlight": "",
+        "subTitle": "We provide a comprehensive ecosystem of digital and creative solutions — each designed to achieve a clear goal and measurable outcome."
+    },
+    "ServicesPage": {
+        "exploreService": "Explore Service",
+        "badge": "What We Excel At",
+        "startProject": "Start Your Project",
+        "whatWeOffer": "What We Offer In",
+        "process": "How We",
+        "work": "Work",
+        "highlights": "Key",
+        "benefits": "Benefits",
+        "faq": "Frequently Asked",
+        "commonQuestions": "Questions",
+        "related": "Related",
+        "services": "Services",
+        "learnMore": "Learn More",
+        "ctaTitle": "Ready to Get Started?",
+        "ctaDescription": "Let's discuss how our {service} services can propel your business forward.",
+        "ctaAction": "Request a Free Consultation"
+    },
+    "Reasons": {
+        "title": "Reasons to choose",
+        "highlight": "Outwin",
+        "items": [
+            {
+                "id": "modern-tech",
+                "title": "Mastery of Modern Technology",
+                "description": "We use the latest tools and platforms to build future-ready solutions that keep your brand ahead of the competition."
+            },
+            {
+                "id": "results",
+                "title": "Results You Can Count On",
+                "description": "We don’t believe in luck — we believe in performance. Our approach is backed by proven frameworks and measurable outcomes."
+            },
+            {
+                "id": "client-first",
+                "title": "A Client-First Partnership",
+                "description": "We listen. We collaborate. We adapt. Your success is our top priority from day one."
+            },
+            {
+                "id": "specialists",
+                "title": "A Team of Specialists, Not Generalists",
+                "description": "From marketers and designers to developers and media producers — every project is handled by experts dedicated to excellence."
+            },
+            {
+                "id": "creative-excellence",
+                "title": "Creative Excellence",
+                "description": "We push boundaries to create visually stunning and impactful designs that resonate with your audience and elevate your brand image."
+            },
+            {
+                "id": "data-driven",
+                "title": "Data-Driven Decisions",
+                "description": "We don't guess. We analyze data to inform our strategies, ensuring every move is calculated to maximize ROI and impact."
+            }
+        ]
+    },
+    "ProjectsPage": {
+        "features": {
+            "badge": "Key Features",
+            "title": "Project",
+            "titleHighlight": "Highlights",
+            "description": "A clear strategic path connecting every phase of the project with measurable results and a unique visual story."
+        },
+        "stats": {
+            "creativeOutputs": "Creative Outputs",
+            "projectsDelivered": "Projects Delivered",
+            "clientRetention": "Client Retention",
+            "onTimeDelivery": "On-Time Delivery"
+        },
+        "items": {
+            "strategicPlanning": "Strategic Planning",
+            "strategicPlanningDescription": "We kick off every project with in-depth research and a structured strategic plan to ensure complete alignment with the client's goals.",
+            "customizedSolutions": "Customized Solutions",
+            "customizedSolutionsDescription": "Every project has its own unique personality, so we design tailored solutions that precisely fit your needs.",
+            "userCentricApproach": "User-Centric Approach",
+            "userCentricApproachDescription": "We design with clear intent, building every touchpoint around the end user for seamless, intuitive interactions.",
+            "timelyDelivery": "Timely Delivery",
+            "timelyDeliveryDescription": "A robust process means clear timelines, and we are committed to delivering every project on schedule.",
+            "qualityAssurance": "Quality Assurance",
+            "qualityAssuranceDescription": "Before launching any project, our team conducts multi-stage quality checks to ensure flawless execution.",
+            "postLaunchSupport": "Post-Launch Support",
+            "postLaunchSupportDescription": "Our work doesn't stop at delivery; we provide ongoing support to help your project scale and grow."
+        },
+        "viewCaseStudy": "View Case Study",
+        "filters": {
+            "label": "Project Filters",
+            "all": "All",
+            "showing": "Showing {count} projects",
+            "empty": "No projects found."
+        },
+        "cta": {
+            "title": "Inspired by Our Work?",
+            "description": "Whatever your vision is, we have the expertise to turn it into reality. Let's collaborate to craft your next success story.",
+            "action": "Start Your Project"
+        },
+        "detail": {
+            "notFound": "Project not found",
+            "backToProjects": "Back to Projects",
+            "client": "Client",
+            "year": "Year",
+            "startSimilarProject": "Get a Similar Service",
+            "projectVideo": "Project Video",
+            "projectGallery": "Project Image Gallery",
+            "thumbnailAlt": "Thumbnail number {index}",
+            "challenge": "The Challenge",
+            "solution": "Our Solution",
+            "keyResults": "Key Results",
+            "relatedProjects": "Related Projects",
+            "viewAllProjects": "View All Projects",
+            "project": "Project",
+            "exploreMore": "Explore More of Our Work",
+            "ctaTitle": "Have a similar project in mind?",
+            "ctaDescription": "Let's collaborate to turn your vision into reality using cutting-edge technology and creative excellence.",
+            "letsTalk": "Let's Talk"
+        }
+    },
+    "PortfolioPage": {
+        "metadata": {
+            "title": "Our Portfolio | Outwin Digital",
+            "description": "Explore and download Outwin's portfolio of digital marketing, branding, web development, and media production work."
+        },
+        "hero": {
+            "badge": "Our Portfolio",
+            "title": "Creative Work &",
+            "highlight": "Success Stories",
+            "description": "Explore Outwin's portfolio of bold digital campaigns, brand identities, and development projects that drove real results across 15+ industries.",
+            "download": "Download Portfolio PDF"
+        },
+        "highlights": {
+            "projectsDelivered": "Projects Delivered",
+            "satisfiedClients": "Satisfied Clients",
+            "industriesCovered": "Industries Covered"
+        },
+        "viewer": {
+            "title": "Outwin Portfolio PDF Viewer",
+            "loading": "PDF viewer is loading…",
+            "openDirectly": "Open PDF directly →"
+        },
+        "empty": {
+            "title": "Portfolio Under Update",
+            "description": "We're updating our portfolio with fresh success stories. Check back soon or contact us directly.",
+            "action": "Request a Copy"
+        },
+        "errors": {
+            "loadFailed": "Failed to load the portfolio. Please try again later."
+        }
+    },
+    "ProjectsShowcase": {
+        "title": "Our",
+        "highlight": "Works",
+        "scrollLeft": "Scroll Left",
+        "scrollRight": "Scroll Right"
+    },
+    "ClientsPage": {
+        "hero": {
+            "badge": "Our Clients",
+            "title": "Let's Become",
+            "highlight": "One Of Our Clients",
+            "description": "Join 70+ leading brands who trust Outwin Digital Solutions for their digital transformation journey across Egypt and the Gulf.",
+            "action": "Start Your Project"
+        },
+        "stats": {
+            "trustedClients": "Trusted Clients",
+            "projectsDelivered": "Projects Delivered",
+            "industriesServed": "Industries Served",
+            "clientSatisfaction": "Client Satisfaction"
+        },
+        "categories": {
+            "All": "All",
+            "Corporates": "Corporates",
+            "Restaurants": "Restaurants",
+            "Real Estates": "Real Estate",
+            "Fashion & Retail": "Fashion & Retail",
+            "Technology": "Technology",
+            "Healthcare": "Healthcare",
+            "Education": "Education"
+        },
+        "results": {
+            "showing": "Showing",
+            "of": "of",
+            "client": "client",
+            "clients": "clients"
+        },
+        "loadMore": "Load More Clients",
+        "cta": {
+            "badge": "Ready to Join?",
+            "title": "Ready to Join",
+            "highlight": "Them?",
+            "description": "Let's discuss how we can transform your digital presence and drive real results.",
+            "action": "Start Your Project"
+        }
+    },
+    "Clients": {
+        "title": "Our",
+        "highlight": "Clients"
+    },
+    "FAQ": {
+        "title": "Questions Asked By",
+        "highlight": "Our Clients",
+        "noFaqs": "No FAQs currently available.",
+        "form": {
+            "title": "Ask Your Question",
+            "button": "Send Your Message",
+            "nameLabel": "Name",
+            "namePlaceholder": "Enter your name",
+            "emailLabel": "Email Address",
+            "emailPlaceholder": "Enter your email address",
+            "questionLabel": "Your Question",
+            "questionPlaceholder": "Type your question here...",
+            "success": "Thank you! Your message was sent successfully.",
+            "error": "Something went wrong. Please try again.",
+            "defaultService": "FAQ Inquiry"
+        },
+        "items": [
+            {
+                "question": "What makes Outwin different from other marketing agencies?",
+                "answer": "Outwin combines strategic thinking, data-driven execution, and high-quality creative work. We focus on delivering measurable results — not just content — through clear KPIs, performance tracking, and continuous optimization."
+            },
+            {
+                "question": "How do you build a digital strategy for a new client?",
+                "answer": "We start with a full audit: market analysis, competitor review, customer insights, and brand positioning. Then we build a tailored roadmap covering content, ads, web, SEO, and overall brand growth."
+            },
+            {
+                "question": "What industries does Outwin specialize in?",
+                "answer": "We work with a wide range of sectors including: Restaurants, Real Estate, E-commerce, Corporate Brands, and Personal Brands. Each industry gets a customized strategy based on its market behavior."
+            },
+            {
+                "question": "How long does it take to see real results?",
+                "answer": "While timelines vary based on industry and goals, most clients start seeing measurable improvements within 4–8 weeks through consistent optimization and data-driven execution."
+            },
+            {
+                "question": "Do you offer complete account management",
+                "answer": "Yes — Outwin provides end-to-end services: Content creation, design, social media management, ads, branding, web development, and reporting. Everything is handled by a dedicated team to ensure consistency and high performance."
+            }
+        ]
+    },
+    "CTA": {
+        "title": "Ready to Transform Your Digital Presence?",
+        "description": "Let's build something exceptional together.",
+        "buttonLabel": "Get in touch"
+    },
+    "Footer": {
+        "followUs": "Follow Us on Social Media",
+        "copyright": "© {year} Outwin. All rights reserved.",
+        "companyTitle": "Company",
+        "aboutUs": "About Us",
+        "services": "Services",
+        "projects": "Projects",
+        "clients": "Clients",
+        "portfolio": "Portfolio",
+        "servicesTitle": "Services",
+        "digitalMarketing": "Digital Marketing",
+        "brandingAndIdentity": "Branding & Identity",
+        "mediaProduction": "Media Production",
+        "webDevelopment": "Web Development",
+        "influencerMarketing": "Influencer Marketing",
+        "resourcesTitle": "Resources",
+        "contact": "Contact Us",
+        "blogs": "Blog",
+        "socialInstagram": "Instagram",
+        "socialLinkedin": "LinkedIn",
+        "socialFacebook": "Facebook",
+        "socialBehance": "Behance",
+        "socialWhatsapp": "WhatsApp",
+        "bookSession": "Book a Session",
+        "faq": "FAQ",
+        "studioDescription": "The first fully integrated content production studio in New Damietta — professional space, advanced equipment, and a team ready to turn your ideas into impactful content.",
+        "workingHours": "Working Hours",
+        "weekdays": "Sat – Thu:",
+        "morning": "9:00 AM",
+        "evening": "12:00 PM",
+        "friday": "Friday:",
+        "closed": "Closed",
+        "bookingRequired": "(Prior Booking Required)",
+        "location": "New Damietta, Egypt",
+        "quickLinks": "Quick Links",
+        "studioCopyright": "© {year} Outwin Studio. All rights reserved.",
+        "career": "career"
+    },
+    "AboutPage": {
+        "hero": {
+            "title": "We Are Outwin",
+            "subtitle": "— Where Strategy Meets Creativity",
+            "description": "Outwin is not just a marketing agency — we are growth partners dedicated to turning ideas into measurable digital experiences. Since our launch in New Damietta, we have built a specialized team that blends strategic depth, aesthetic design, and performance tech to deliver real results for our clients in competitive markets."
+        },
+        "story": {
+            "title": "Our Story",
+            "description": "Outwin started with a simple vision: the Egyptian and Arab markets deserve a marketing agency that combines global quality with a deep understanding of local culture. We founded our agency on one core principle — <highlight>every project is treated as if it were our own</highlight>. This principle turned yesterday's clients into today's partners and made Outwin a trusted reference in digital marketing across the Damietta and Northern Egypt region."
+        },
+        "vision": {
+            "title": "Our Vision",
+            "description": "To be the premier digital agency trusted by Egyptian and Arab companies to build their presence and grow their businesses in the digital world."
+        },
+        "mission": {
+            "title": "Our Mission",
+            "description": "We provide integrated, data-driven, and creatively led marketing solutions that empower companies to genuinely connect with their audience and achieve tangible, measurable results."
+        },
+        "valuesTitle": "Our Core Values",
+        "values": {
+            "transparency": {
+                "label": "Transparency",
+                "description": "We speak honestly about what we can achieve and what we can't. No false promises."
+            },
+            "innovation": {
+                "label": "Innovation",
+                "description": "We keep up with the latest tools and trends to deliver future-ready solutions."
+            },
+            "responsibility": {
+                "label": "Responsibility",
+                "description": "We take ownership of every project and stick to agreed-upon deadlines and standards."
+            },
+            "results": {
+                "label": "Results",
+                "description": "We measure every step with clear KPIs. Success is quantified by real numbers."
+            }
+        },
+        "faqs": {
+            "whoWeAre": {
+                "question": "Who We Are",
+                "answer": "Outwin is a digital marketing agency designed to help brands grow and stand out in competitive markets..."
+            },
+            "whatWeDo": {
+                "question": "What We Do",
+                "answer": "We offer integrated marketing solutions covering: digital marketing, visual identity, media production, and web development..."
+            },
+            "ourApproach": {
+                "question": "Our Approach",
+                "answer": "Our work relies on transparency and collaboration: strategy first, creative execution, and a focus on performance..."
+            },
+            "whyOutwin": {
+                "question": "Why Outwin?",
+                "answer": "Custom solutions, a perfect balance of creativity and performance, and transparent communication focused on results."
+            },
+            "ourVision": {
+                "question": "Our Vision",
+                "answer": "To be the trusted digital partner for ambitious brands across Egypt and the Gulf."
+            },
+            "ourMission": {
+                "question": "Our Mission",
+                "answer": "To empower brands through strategic thinking, creative excellence, and measurable digital performance."
+            },
+            "letsBuild": {
+                "question": "Let's Build the Future Together",
+                "answer": "We believe strong brands are built through strategy, consistency, and smart execution."
+            }
+        },
+        "cta": {
+            "title": "Ready to partner with a future-focused agency?",
+            "description": "Let's connect your brand with the digital marketing future.",
+            "button": "Contact Us"
+        }
+    },
+    "CareerPage": {
+        "metadata": {
+            "title": "Careers at Outwin | Join Our Team",
+            "description": "Explore career opportunities at Outwin and help us create bold digital experiences for brands around the world."
+        },
+        "hero": {
+            "badge": "Careers",
+            "title": "Join Our Team at Outwin",
+            "description": "Help us craft bold digital experiences for brands around the world."
+        },
+        "labels": {
+            "step": "Step",
+            "salary": "Salary",
+            "experience": "Experience",
+            "deadline": "Deadline",
+            "skills": "Skills",
+            "responsibilities": "Responsibilities",
+            "requirements": "Requirements"
+        },
+        "actions": {
+            "applyNow": "Apply Now"
+        },
+        "empty": "There are no open positions at the moment.",
+        "jobs": {
+            "webDesigner": {
+                "title": "Web Designer",
+                "salary": "$45,000 - $60,000 per year",
+                "experience": "1+ year",
+                "deadline": "30/09/2025",
+                "skills": "Proficiency in Adobe Creative Suite and Figma, with a strong understanding of UI/UX and responsive design."
+            },
+            "mobileAppDeveloper": {
+                "title": "Mobile App Developer",
+                "salary": "$55,000 - $75,000 per year",
+                "experience": "2+ years",
+                "deadline": "15/10/2025",
+                "skills": "Experience in iOS or Android development, with solid knowledge of mobile design patterns and testing."
+            },
+            "digitalMarketingSpecialist": {
+                "title": "Digital Marketing Specialist",
+                "salary": "$50,000 - $65,000 per year",
+                "experience": "3+ years",
+                "deadline": "20/11/2025",
+                "skills": "Hands-on experience with SEO, SEM, social media marketing, and analytics tools such as Google Analytics and Meta Ads."
+            },
+            "projectManager": {
+                "title": "Project Manager",
+                "salary": "$60,000 - $80,000 per year",
+                "experience": "5+ years",
+                "deadline": "05/12/2025",
+                "skills": "Strong communication and leadership skills, with the ability to manage timelines and cross-functional teams."
+            }
+        },
+        "howToApply": {
+            "title": "How to Apply",
+            "description": "Follow this step carefully to ensure your application is complete and stands out to our hiring team.",
+            "steps": {
+                "exploreJobListings": "Explore Job Listings",
+                "reviewJobDescription": "Review Job Description",
+                "prepareApplication": "Prepare Your Application",
+                "completeApplicationForm": "Complete the Application Form",
+                "uploadDocuments": "Upload Your Documents",
+                "submitApplication": "Submit Your Application",
+                "applicationReview": "Application Review",
+                "interviewProcess": "Interview Process"
+            }
+        }
+    },
+    "ProjectsCarousel": {
+        "noProjects": "No projects currently available in this category.",
+        "viewAll": "View All",
+        "defaultTitle": "Projects",
+        "categoryTitle": "{category} Projects",
+        "open": "Open"
+    },
+    "ServicesPageMain": {
+        "badge": "What We Offer",
+        "titlePrefix": "Our Premium",
+        "titleHighlight": "Services",
+        "description": "We offer a comprehensive suite of digital marketing services designed to elevate your brand and accelerate business growth across all digital channels.",
+        "stats": {
+            "services": "Services",
+            "industries": "Target Industries",
+            "projects": "Projects Delivered",
+            "satisfaction": "Client Satisfaction"
+        },
+        "cta": {
+            "title": "Stop guessing, start growing.",
+            "description": "Our integrated services are built to deliver a measurable ROI. Let's discuss your growth strategy.",
+            "button": "Request a Quote"
+        }
+    },
+    "BlogsPage": {
+        "title": "DIGITAL MARKETING SERVICES THAT DRIVE REAL BUSINESS GROWTH",
+        "description": "In today’s competitive digital landscape, having a strong online presence is no longer optional — it’s essential. Discover how data-driven strategies can transform your brand.",
+        "CTA": "Read full blog"
+    }
+}
