@@ -5,6 +5,7 @@ import { notFound } from "next/navigation";
 import { Toaster } from "sonner";
 import "./globals.css";
 import { AppProvider } from "@/shared/providers/AppProvider";
+import { PasswordRecoveryRedirect } from "@/shared/providers/PasswordRecoveryRedirect";
 import { fetchUser } from "@/lib/supabase/services/auth/user/fetch-user.service";
 import { fetchProfile } from "@/lib/supabase/services/auth/user/fetch-profile.service";
 import { routing } from "@/i18n/routing";
@@ -45,6 +46,7 @@ export default async function LocaleLayout({
   return (
     <div lang={locale} dir={dir} className={`${fontClass} min-h-screen w-full`}>
       <NextIntlClientProvider messages={messages}>
+        <PasswordRecoveryRedirect />
         <AppProvider profile={profile}>{children}</AppProvider>
         <Toaster richColors position="top-center" />
       </NextIntlClientProvider>
