@@ -4,7 +4,7 @@ import { Link } from "@/i18n/routing";
 import { buildWaMeLink } from "@/lib/studio-admin/whatsapp";
 import { confirmationMethodLabel } from "@/lib/booking/confirmation-method";
 import { getBookingStatusConfig, type BookingStatusKey } from "@/lib/studio-admin/booking-status";
-import { Booking } from "@/lib/schemas/booking.schema";
+import type { Booking } from "@/lib/schemas/booking.schema";
 import useSpace from "@/features/studio-admin/hooks/use-space";
 import { formatSlotRange12h } from "@/lib/booking/formatters/format-time";
 

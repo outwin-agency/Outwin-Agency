@@ -51,6 +51,7 @@ const ProjectsShowcase = ({ projects = [] }: { projects?: Project[] }) => {
   }, [filteredProjects]);
 
   useEffect(() => {
+    const container = projectsContainerRef.current;
     const observer = new IntersectionObserver(
       ([entry]) => {
         if (entry.isIntersecting) setIsVisible(true);
@@ -58,14 +59,10 @@ const ProjectsShowcase = ({ projects = [] }: { projects?: Project[] }) => {
       { threshold: 0.1 }
     );
 
-    if (projectsContainerRef.current) {
-      observer.observe(projectsContainerRef.current);
-    }
+    if (container) observer.observe(container);
 
     return () => {
-      if (projectsContainerRef.current) {
-        observer.unobserve(projectsContainerRef.current);
-      }
+      observer.disconnect();
     };
   }, []);
 

@@ -1,4 +1,4 @@
-import { NextRequest, NextResponse } from "next/server";
+import { type NextRequest, NextResponse } from "next/server";
 import { sanityFetch, getAllClientsQuery } from "@/lib/sanity";
 
 const supportedLocales = new Set(["ar", "en"]);

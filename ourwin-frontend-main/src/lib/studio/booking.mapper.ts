@@ -1,5 +1,5 @@
 ﻿import { buildBookingRequirementsSnapshotFromForm } from "../booking/requirements-snapshot";
-import { Booking } from "../schemas/booking.schema";
+import type { Booking } from "../schemas/booking.schema";
 
 const MOCK_IDS = {
     payment_status_id: "22222222-2222-4222-8222-222222222222",

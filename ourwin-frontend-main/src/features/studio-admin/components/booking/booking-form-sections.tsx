@@ -1,6 +1,6 @@
 import type { UseFormRegister, FieldErrors, Control, UseFormSetValue } from "react-hook-form";
 import { Controller } from "react-hook-form";
-import { BookingFormValues } from "@/lib/schemas/inputs/booking-form-inputs.schema";
+import type { BookingFormValues } from "@/lib/schemas/inputs/booking-form-inputs.schema";
 import type { AvailabilitySlot } from "@/lib/availability";
 
 interface SpaceOption {

@@ -1,6 +1,6 @@
 import { hydrateBookingCatalogRow } from "@/lib/supabase/services/booking/booking-catalog.service";
-﻿import { SupabaseClient } from "@supabase/supabase-js";
-import { Booking } from "@/lib/schemas/booking.schema";
+﻿import type { SupabaseClient } from "@supabase/supabase-js";
+import type { Booking } from "@/lib/schemas/booking.schema";
 
 export interface BookingDetailDisplayMetadata {
   customerLabel: string;

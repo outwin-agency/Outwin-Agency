@@ -3,7 +3,7 @@
 import { useState, useEffect } from "react";
 import Image from "next/image";
 import { Link } from "@/i18n/routing";
-import { motion, Variants } from "framer-motion";
+import { motion, type Variants } from "framer-motion";
 import { Container, SectionWrapper } from "@/shared/components";
 import TopHero from "@/components/common/top-hero";
 import StatsGrid from "@/components/common/stats-grid";

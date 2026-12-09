@@ -3,7 +3,7 @@
 import { useQuery, useMutation, useQueryClient } from "@tanstack/react-query";
 import { createClient } from "@/lib/supabase/client";
 import fetchAllPriceConfigs from "@/lib/supabase/services/prices/fetch-all-price-configs.service";
-import { UpdatePriceConfigInput } from "@/lib/schemas/price-config.schema";
+import type { UpdatePriceConfigInput } from "@/lib/schemas/price-config.schema";
 import { deletePriceConfigAction, syncRequiredPriceConfigsAction, updatePriceConfigAction } from "../actions/price_config";
 
 export const PRICE_CONFIGS_QUERY_KEY = ["price-configs"] as const;

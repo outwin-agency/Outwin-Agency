@@ -1,4 +1,4 @@
-import { SupabaseClient } from "@supabase/supabase-js";
+import type { SupabaseClient } from "@supabase/supabase-js";
 import type { SpaceType } from "@/lib/schemas/areas/spacetype.schema";
 
 export default async function getSpaces(

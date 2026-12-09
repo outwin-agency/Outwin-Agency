@@ -1,4 +1,4 @@
-import { SupabaseClient } from "@supabase/supabase-js";
+import type { SupabaseClient } from "@supabase/supabase-js";
 import type { Setup } from "@/lib/schemas/areas/setup.schema";
 
 export default async function getSetups(supabase: SupabaseClient): Promise<Setup[]> {

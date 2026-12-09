@@ -40,6 +40,8 @@ function blankItem(): EditableItem {
   };
 }
 
+const EMPTY_ITEMS: EditableItem[] = [];
+
 function editableItems(items: InvoiceDetail["items"]): EditableItem[] {
   const existingItems = items.map((item) => ({
     item_key: item.item_key,
@@ -101,7 +103,7 @@ export function InvoiceDraftEditor({ invoice }: { invoice: InvoiceDetail }) {
   const watchedItems = watch("items");
   const watchedDiscountPercentage = watch("discountPercentage");
   const watchedNotes = watch("notes");
-  const formItems = watchedItems ?? [];
+  const formItems = useMemo(() => watchedItems ?? EMPTY_ITEMS, [watchedItems]);
 
   const totals = useMemo(() => {
     const calculated = calculateInvoiceTotals({

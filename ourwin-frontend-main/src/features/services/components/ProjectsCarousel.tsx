@@ -1,6 +1,6 @@
 "use client";
 
-import { useRef, useState, useEffect } from "react";
+import { useRef, useState, useEffect, useCallback } from "react";
 import Image from "next/image";
 import { Link } from "@/i18n/routing";
 import { useTranslations, useLocale } from "next-intl";
@@ -19,9 +19,10 @@ const ProjectsCarousel = ({
   const locale = useLocale();
   const isRtl = locale === "ar";
 
-  const checkScrollability = () => {
-    if (!scrollContainerRef.current) return;
-    const { scrollLeft, scrollWidth, clientWidth } = scrollContainerRef.current;
+  const checkScrollability = useCallback(() => {
+    const container = scrollContainerRef.current;
+    if (!container) return;
+    const { scrollLeft, scrollWidth, clientWidth } = container;
 
     if (isRtl) {
       setCanScrollLeft(Math.abs(scrollLeft) < scrollWidth - clientWidth - 10);
@@ -30,22 +31,20 @@ const ProjectsCarousel = ({
       setCanScrollLeft(scrollLeft > 10);
       setCanScrollRight(scrollLeft < scrollWidth - clientWidth - 10);
     }
-  };
+  }, [isRtl]);
 
   useEffect(() => {
     checkScrollability();
     const container = scrollContainerRef.current;
-    if (container) {
-      container.addEventListener("scroll", checkScrollability);
-      window.addEventListener("resize", checkScrollability);
-    }
+    if (!container) return;
+
+    container.addEventListener("scroll", checkScrollability);
+    window.addEventListener("resize", checkScrollability);
     return () => {
-      if (container) {
-        container.removeEventListener("scroll", checkScrollability);
-        window.removeEventListener("resize", checkScrollability);
-      }
+      container.removeEventListener("scroll", checkScrollability);
+      window.removeEventListener("resize", checkScrollability);
     };
-  }, [projects, isRtl]);
+  }, [checkScrollability, projects]);
 
   const scroll = (direction) => {
     if (!scrollContainerRef.current) return;

@@ -1,5 +1,5 @@
-import { Booking } from "@/lib/schemas/booking.schema";
-import { SupabaseClient } from "@supabase/supabase-js";
+import type { Booking } from "@/lib/schemas/booking.schema";
+import type { SupabaseClient } from "@supabase/supabase-js";
 
 export default async function createBooking(
     supabase: SupabaseClient,
