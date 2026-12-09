@@ -3,6 +3,7 @@
 import type { InvoiceDetail } from "@/features/studio-admin/hooks/useInvoice";
 import { createSupabaseAdminClient } from "@/lib/supabase/admin";
 import { createSupabaseServerClient } from "@/lib/supabase/server";
+import { invoiceCustomerName } from "@/lib/studio-admin/invoice-customer";
 import { hydrateBookingCatalogRow } from "@/lib/supabase/services/booking/booking-catalog.service";
 import type { InvoiceStatus } from "@/lib/studio-admin/invoice-status";
 
@@ -155,10 +156,7 @@ export async function getInvoiceAction(
         },
         customer: {
             id: customer?.id ?? invoiceRow.customer_id ?? "unknown-customer",
-            full_name:
-                customer?.full_name ??
-                booking?.customer_name ??
-                "عميل غير محدد",
+            full_name: invoiceCustomerName(booking?.customer_name, customer?.full_name),
             email: customer?.email ?? booking?.customer_email ?? null,
             whatsapp_number:
                 customer?.whatsapp_number ??

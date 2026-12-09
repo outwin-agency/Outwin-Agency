@@ -1,6 +1,7 @@
 import type { SupabaseClient } from "@supabase/supabase-js";
 import type { BookingStatusKey } from "@/lib/studio-admin/booking-status";
 import type { InvoicePaymentStatusKey } from "@/lib/studio-admin/payment-status";
+import { invoiceCustomerName } from "@/lib/studio-admin/invoice-customer";
 import { hydrateBookingCatalogRows } from "@/lib/supabase/services/booking/booking-catalog.service";
 
 export interface SearchBookingItem {
@@ -44,6 +45,7 @@ type RawInvoiceRow = {
   status: string;
   issue_date: string;
   customers: { full_name: string } | null;
+  bookings: { customer_name: string | null } | null;
 };
 
 const SEARCH_LIMIT = 10;
@@ -82,7 +84,8 @@ function buildInvoiceSearchQuery(supabase: SupabaseClient, searchPattern: string
       total_amount,
       status,
       issue_date,
-      customers ( full_name )
+      customers ( full_name ),
+      bookings ( customer_name )
     `)
     .order("created_at", { ascending: false })
     .limit(SEARCH_LIMIT);
@@ -107,7 +110,7 @@ function normalizeInvoice(row: RawInvoiceRow): SearchInvoiceItem {
   return {
     id: row.id,
     number: row.invoice_number,
-    customerName: row.customers?.full_name ?? "عميل غير مسمى",
+    customerName: invoiceCustomerName(row.bookings?.customer_name, row.customers?.full_name, "عميل غير مسمى"),
     amount: `${(row.total_amount ?? 0).toLocaleString()} جنيه`,
     date: row.issue_date || "—",
     status: (row.status as InvoicePaymentStatusKey) ?? FALLBACK_INVOICE_STATUS,

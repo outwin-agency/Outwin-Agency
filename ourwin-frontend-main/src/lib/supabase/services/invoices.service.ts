@@ -2,6 +2,7 @@ import { hydrateBookingCatalogRow, hydrateBookingCatalogRows, resolveBookingCata
 import type { SupabaseClient } from "@supabase/supabase-js";
 import type { OpenBookingInvoiceInputType } from "@/lib/schemas/inputs/open-booking-invoice-inputs.schema";
 import type { PriceConfig } from "@/lib/schemas/price-config.schema";
+import { invoiceCustomerName } from "@/lib/studio-admin/invoice-customer";
 import { createSupabaseServerClient } from "@/lib/supabase/server";
 import updateBookingPricing from "@/lib/supabase/services/booking/update-booking-pricing.service";
 import fetchAllPriceConfigs from "@/lib/supabase/services/prices/fetch-all-price-configs.service";
@@ -98,6 +99,7 @@ type InvoiceRelationRow = {
   customers: { full_name: string } | null;
   bookings: {
     id: string | null;
+    customer_name: string | null;
     space_type: string | null;
     service_type: string | null;
     booking_number: string | null;
@@ -318,7 +320,7 @@ export async function fetchInvoices(): Promise<InvoiceListRow[]> {
     .select(`
       id, booking_id, invoice_number, issue_date, total_amount, status,
       customers(full_name),
-      bookings(id, space_type_id, service_id, setup_id, session_price_config_id, space_type, service_type, booking_number)
+      bookings(id, customer_name, space_type_id, service_id, setup_id, session_price_config_id, space_type, service_type, booking_number)
     `)
     .eq("is_active", true)
     .order("created_at", { ascending: false });
@@ -334,7 +336,7 @@ export async function fetchInvoices(): Promise<InvoiceListRow[]> {
     payment_status_key: row.status ?? "draft",
     payment_status_label: row.status ?? "draft",
     issue_date: row.issue_date,
-    customer_name: row.customers?.full_name ?? "-",
+    customer_name: invoiceCustomerName(row.bookings?.customer_name, row.customers?.full_name, "-"),
     booking_label: `${row.bookings?.booking_number ?? "-"} - ${names.get(row.bookings?.id ?? "")?.space_name ?? row.bookings?.space_type ?? "-"} (${names.get(row.bookings?.id ?? "")?.service_name ?? row.bookings?.service_type ?? "-"})`,
     booking_number: row.bookings?.booking_number ?? "-",
   }));

@@ -3,6 +3,7 @@
 import { toast } from "sonner";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { createClient } from "@/lib/supabase/client";
+import { invoiceCustomerName } from "@/lib/studio-admin/invoice-customer";
 import type { UpdateInvoiceInputType } from "@/lib/schemas/inputs/open-booking-invoice-inputs.schema";
 import { editStudioInvoiceAction, saveStudioInvoiceDraftAction, issueStudioInvoiceAction, reissueStudioInvoiceAction, updateInvoiceStatusAction } from "@/features/studio-admin/actions/invoices.actions";
 import { hydrateBookingCatalogRow } from "@/lib/supabase/services/booking/booking-catalog.service";
@@ -230,7 +231,7 @@ export function useInvoice(id: string) {
         },
         customer: {
           id: customer?.id ?? invoiceRow.customer_id ?? "unknown-customer",
-          full_name: customer?.full_name ?? booking?.customer_name ?? "عميل غير محدد",
+          full_name: invoiceCustomerName(booking?.customer_name, customer?.full_name),
           email: customer?.email ?? booking?.customer_email ?? null,
           whatsapp_number: customer?.whatsapp_number ?? booking?.customer_phone ?? "",
         },
