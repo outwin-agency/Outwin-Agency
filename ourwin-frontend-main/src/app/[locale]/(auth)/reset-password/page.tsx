@@ -17,6 +17,8 @@ export default function ResetPasswordPage() {
   useEffect(() => {
     const url = new URL(window.location.href);
     const hashParams = new URLSearchParams(url.hash.slice(1));
+    const tokenHash =
+      url.searchParams.get("token_hash") ?? hashParams.get("token_hash");
     const isRecovery =
       url.searchParams.get("recovery") === "1" ||
       url.searchParams.get("type") === "recovery" ||
@@ -29,9 +31,47 @@ export default function ResetPasswordPage() {
 
     let active = true;
     const supabase = createClient();
+    const clearRecoveryTokensFromUrl = () => {
+      const cleanUrl = new URL(window.location.href);
+      for (const key of [
+        "code",
+        "token",
+        "token_hash",
+        "type",
+        "access_token",
+        "refresh_token",
+        "expires_at",
+        "expires_in",
+        "token_type",
+      ]) {
+        cleanUrl.searchParams.delete(key);
+      }
+      cleanUrl.hash = "";
+      cleanUrl.searchParams.set("recovery", "1");
+      window.history.replaceState(window.history.state, "", cleanUrl.toString());
+    };
 
     void (async () => {
       try {
+        if (tokenHash && isRecovery) {
+          const { data, error } = await supabase.auth.verifyOtp({
+            token_hash: tokenHash,
+            type: "recovery",
+          });
+          if (!active) return;
+
+          if (error) {
+            toast.error(error.message);
+            setStatus("invalid");
+            return;
+          }
+
+          if (data.session) clearRecoveryTokensFromUrl();
+
+          setStatus(data.session ? "ready" : "invalid");
+          return;
+        }
+
         const { data, error } = await supabase.auth.getSession();
         if (!active) return;
 
@@ -40,6 +80,8 @@ export default function ResetPasswordPage() {
           setStatus("invalid");
           return;
         }
+
+        if (data.session) clearRecoveryTokensFromUrl();
 
         setStatus(data.session ? "ready" : "invalid");
       } catch (error) {

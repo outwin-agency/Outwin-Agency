@@ -2,14 +2,21 @@
 
 import React, { useState } from 'react'
 import Image from 'next/image'
+import { useLocale } from 'next-intl'
+import { toast } from 'sonner'
 import { useLogin } from '@/lib/auth/hooks/useLogin'
+import { createClient } from '@/lib/supabase/client'
 import { LoginInputsSchema } from '@/lib/schemas/inputs/login-inputs.schema'
 
 function Page() {
+    const locale = useLocale()
     const [email, setEmail] = useState('')
     const [password, setPassword] = useState('')
     const [showPassword, setShowPassword] = useState(false)
     const [fieldErrors, setFieldErrors] = useState<Record<string, string>>({})
+    const [isResetMode, setIsResetMode] = useState(false)
+    const [isSendingRecovery, setIsSendingRecovery] = useState(false)
+    const [recoverySent, setRecoverySent] = useState(false)
 
     const { signInWithPassword, isLoading } = useLogin()
 
@@ -29,6 +36,34 @@ function Page() {
 
         setFieldErrors({})
         signInWithPassword(result.data)
+    }
+
+    const onRecoverySubmit = async (e: React.FormEvent<HTMLFormElement>) => {
+        e.preventDefault()
+        setIsSendingRecovery(true)
+
+        try {
+            const redirectTo = new URL(
+                `/${locale}/reset-password?recovery=1`,
+                window.location.origin,
+            ).toString()
+            const { error } = await createClient().auth.resetPasswordForEmail(
+                email.trim(),
+                { redirectTo },
+            )
+
+            if (error) {
+                toast.error(error.message)
+                return
+            }
+
+            setRecoverySent(true)
+            toast.success('إذا كان البريد مسجلاً، ستصلك رسالة لاستعادة كلمة المرور')
+        } catch (error) {
+            toast.error(error instanceof Error ? error.message : 'تعذر إرسال رابط الاستعادة')
+        } finally {
+            setIsSendingRecovery(false)
+        }
     }
 
     return (
@@ -86,7 +121,7 @@ function Page() {
                             </p>
                         </div>
 
-                        <form className="flex flex-col gap-5" onSubmit={onSubmit}>
+                        {!isResetMode && <form className="flex flex-col gap-5" onSubmit={onSubmit}>
                             {/* Email field */}
                             <div className="flex flex-col gap-2">
                                 <label
@@ -160,15 +195,18 @@ function Page() {
                                 )}
                             </div>
 
-                            {/* Forgot password */}
-                            {/* <div className="flex justify-end -mt-1">
+                            <div className="flex justify-end -mt-1">
                                 <button
                                     type="button"
+                                    onClick={() => {
+                                        setRecoverySent(false)
+                                        setIsResetMode(true)
+                                    }}
                                     className="font-studio-label-md text-studio-label-md text-studio-primary hover:text-studio-primary-fixed hover:underline transition-colors"
                                 >
                                     نسيت كلمة المرور؟
                                 </button>
-                            </div> */}
+                            </div>
 
                             {/* Submit button */}
                             <button
@@ -188,7 +226,64 @@ function Page() {
                                     </>
                                 )}
                             </button>
-                        </form>
+                        </form>}
+
+                        {isResetMode && (
+                            recoverySent ? (
+                                <div className="flex flex-col gap-5 text-center">
+                                    <p role="status" className="font-studio-body-md text-studio-body-md text-studio-on-surface-variant">
+                                        افتح رسالة الاستعادة من نفس المتصفح الذي طلبت منه تغيير كلمة المرور.
+                                    </p>
+                                    <button
+                                        type="button"
+                                        onClick={() => setIsResetMode(false)}
+                                        className="font-studio-label-md text-studio-primary hover:text-studio-primary-fixed hover:underline transition-colors"
+                                    >
+                                        العودة لتسجيل الدخول
+                                    </button>
+                                </div>
+                            ) : (
+                                <form className="flex flex-col gap-5" onSubmit={onRecoverySubmit}>
+                                    <p className="font-studio-body-md text-studio-body-md text-studio-on-surface-variant">
+                                        أدخل بريد حسابك وسنرسل رابطًا لتعيين كلمة مرور جديدة.
+                                    </p>
+                                    <div className="flex flex-col gap-2">
+                                        <label
+                                            className="font-studio-label-md text-studio-label-md text-studio-on-surface-variant"
+                                            htmlFor="recovery-email"
+                                        >
+                                            البريد الإلكتروني
+                                        </label>
+                                        <input
+                                            id="recovery-email"
+                                            dir="ltr"
+                                            type="email"
+                                            required
+                                            autoComplete="email"
+                                            value={email}
+                                            onChange={(e) => setEmail(e.target.value)}
+                                            placeholder="user@outwinstudio.com"
+                                            style={{ textAlign: 'right' }}
+                                            className="w-full bg-studio-surface-container-high border border-studio-outline-variant rounded-xl py-3.5 px-4 font-studio-body-md text-studio-body-md text-studio-on-surface focus:outline-none focus:border-studio-primary focus:ring-2 focus:ring-studio-primary/20 transition-all placeholder:text-studio-on-surface-variant/40"
+                                        />
+                                    </div>
+                                    <button
+                                        type="submit"
+                                        disabled={isSendingRecovery}
+                                        className="w-full bg-studio-primary text-studio-on-primary font-studio-title-lg text-studio-body-lg font-bold py-3.5 rounded-xl flex justify-center items-center gap-2 hover:bg-studio-primary-fixed transition-all disabled:opacity-60 disabled:cursor-not-allowed"
+                                    >
+                                        {isSendingRecovery ? 'جارٍ إرسال الرابط...' : 'إرسال رابط الاستعادة'}
+                                    </button>
+                                    <button
+                                        type="button"
+                                        onClick={() => setIsResetMode(false)}
+                                        className="font-studio-label-md text-studio-primary hover:text-studio-primary-fixed hover:underline transition-colors"
+                                    >
+                                        العودة لتسجيل الدخول
+                                    </button>
+                                </form>
+                            )
+                        )}
                     </div>
 
                     {/* Bottom info */}
